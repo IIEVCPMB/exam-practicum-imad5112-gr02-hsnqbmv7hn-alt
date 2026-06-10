@@ -1,0 +1,7 @@
+Write-up proving functionality:
+1. Navigation: Splash → Main → Add/View → Back all work. Tested 5 times.
+2. Arrays + Loops: Total Items uses for-loop. Added 2 items, total increased correctly.
+3. Parallel Arrays: Index 0 = Tent in all 4 arrays. Index 1 = Marshmallows. Data stays aligned.
+4. User Input: Add screen validates empty fields + qty>0.
+5. Sample Data: App starts with 3 items from brief: Tent, Marshmallows, Flashlight.
+All requirements met.

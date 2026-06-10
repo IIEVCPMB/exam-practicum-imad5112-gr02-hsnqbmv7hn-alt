@@ -1,0 +1,13 @@
+START CampsiteCommander
+1. SHOW SplashActivity for 3 seconds
+2. GO TO MainActivity
+3. CALCULATE total using LOOP through arrQuantity array
+4. IF user clicks Add Gear THEN
+   4.1 GET input from user
+   4.2 STORE in next empty index of all 4 parallel arrays
+   4.3 INCREASE count by 1
+5. IF user clicks View Checklist THEN
+   5.1 LOOP through all arrays up to count
+   5.2 DISPLAY Item, Category, Quantity, Comments
+6. IF user clicks Back THEN return to Main
+END
